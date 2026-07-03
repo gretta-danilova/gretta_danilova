@@ -1,0 +1,2 @@
+# gretta_danilova
+резюме

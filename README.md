@@ -1,2 +1,2 @@
-# gretta_danilova
+# gretta-danilova
 резюме
